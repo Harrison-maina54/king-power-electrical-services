@@ -12,9 +12,25 @@
         <p>Your Trusted Power Partner</p>
     </header>
 
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
     <section id="about">
         <h2>About Us</h2>
-        <p>King Power Electrical Services is a professional electrical company based in Laikipia – Sipili, Kenya. We provide high-quality, reliable, and affordable electrical solutions for residential, commercial, and industrial clients.</p>
+        <p>
+            King Power Electrical Services is a professional electrical company based in 
+            <strong>Laikipia – Sipili, Kenya</strong>. We specialize in providing reliable, affordable, 
+            and high-quality electrical services for residential, commercial, and industrial clients.
+        </p>
+        <p>
+            Our mission is to deliver safe, efficient, and innovative electrical solutions that meet 
+            the highest standards of performance and customer satisfaction.
+        </p>
     </section>
 
     <section id="services">
@@ -22,7 +38,7 @@
         <ul>
             <li>Electrical wiring and installations</li>
             <li>Lighting and power systems</li>
-            <li>Solar power solutions</li>
+            <li>Solar power installations and maintenance</li>
             <li>Electrical maintenance and troubleshooting</li>
             <li>Control and automation systems</li>
         </ul>
@@ -30,24 +46,30 @@
 
     <section id="contact">
         <h2>Contact Us</h2>
-        <form action="#" method="post">
-            <label for="name">Name:</label><br>
-            <input type="text" id="name" name="name" required><br><br>
+        <p>If you have any questions or would like to request a service, please fill out the form below.</p>
 
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email" required><br><br>
+        <form action="https://formspree.io/f/xpwyvnpn" method="POST">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Your name" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="_replyto" placeholder="you@example.com" required><br><br>
 
             <label for="message">Message:</label><br>
-            <textarea id="message" name="message" rows="5" required></textarea><br><br>
+            <textarea id="message" name="message" rows="6" placeholder="Write your message..." required></textarea><br><br>
 
             <button type="submit">Send Message</button>
         </form>
-        <p>📞 Phone: 0746597887<br>
-           ✉️ Email: hozonking4@gmail.com</p>
+
+        <div class="contact-info">
+            <p>📍 <strong>Location:</strong> Laikipia – Sipili, Kenya</p>
+            <p>📞 <strong>Phone:</strong> 0746597887</p>
+            <p>✉️ <strong>Email:</strong> hozonking4@gmail.com</p>
+        </div>
     </section>
 
     <footer>
-        <p>© 2025 King Power Electrical Services | All Rights Reserved</p>
+        <p>© 2025 King Power Electrical Services | Designed with 💡 by Harrison Maina</p>
     </footer>
 </body>
 </html>
